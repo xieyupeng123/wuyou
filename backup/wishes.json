@@ -730,6 +730,20 @@
       "author": "伽塔",
       "status": "open",
       "createdAt": 1796021412859
+    },
+    {
+      "id": "b50b88b1-ed42-4aa9-ad60-41f4ae218a20",
+      "text": "〔想吃的菜〕狼牙土豆",
+      "author": "我们",
+      "status": "open",
+      "createdAt": 1796282572075
+    },
+    {
+      "id": "56886096-c038-4f13-b3de-99e84c7fa132",
+      "text": "〔想吃的菜〕扬州炒饭",
+      "author": "归无",
+      "status": "open",
+      "createdAt": 1796282588124
     }
   ]
 }
