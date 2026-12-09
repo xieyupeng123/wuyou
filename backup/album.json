@@ -1,6 +1,15 @@
 {
   "photos": [
     {
+      "id": "fa71257e-14fc-498d-ae09-a11a69b5595d",
+      "caption": "",
+      "width": 896,
+      "height": 276,
+      "uploader": "wc",
+      "createdAt": 1796834392698,
+      "src": "https://wuyou-api.pages.dev?image=fa71257e-14fc-498d-ae09-a11a69b5595d"
+    },
+    {
       "id": "afa53d5a-b7ba-4cc1-aada-891b75041302",
       "caption": "白切鸡",
       "width": 720,
